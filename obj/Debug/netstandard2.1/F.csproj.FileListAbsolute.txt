@@ -1,0 +1,10 @@
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\bin\Debug\netstandard2.1\F.deps.json
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\bin\Debug\netstandard2.1\F.dll
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\bin\Debug\netstandard2.1\F.pdb
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\obj\Debug\netstandard2.1\F.csproj.AssemblyReference.cache
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\obj\Debug\netstandard2.1\F.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\obj\Debug\netstandard2.1\F.AssemblyInfoInputs.cache
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\obj\Debug\netstandard2.1\F.AssemblyInfo.cs
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\obj\Debug\netstandard2.1\F.csproj.CoreCompileInputs.cache
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\obj\Debug\netstandard2.1\F.dll
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\obj\Debug\netstandard2.1\F.pdb

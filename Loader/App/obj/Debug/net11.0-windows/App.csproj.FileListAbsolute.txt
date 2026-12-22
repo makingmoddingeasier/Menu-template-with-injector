@@ -1,0 +1,16 @@
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\bin\Debug\net11.0-windows\F.Injector.exe
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\bin\Debug\net11.0-windows\F.Injector.deps.json
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\bin\Debug\net11.0-windows\F.Injector.runtimeconfig.json
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\bin\Debug\net11.0-windows\F.Injector.runtimeconfig.dev.json
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\bin\Debug\net11.0-windows\F.Injector.dll
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\bin\Debug\net11.0-windows\F.Injector.pdb
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\obj\Debug\net11.0-windows\App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\obj\Debug\net11.0-windows\App.AssemblyInfoInputs.cache
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\obj\Debug\net11.0-windows\App.AssemblyInfo.cs
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\obj\Debug\net11.0-windows\App.csproj.CoreCompileInputs.cache
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\obj\Debug\net11.0-windows\F.Injector.dll
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\obj\Debug\net11.0-windows\refint\F.Injector.dll
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\obj\Debug\net11.0-windows\F.Injector.pdb
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\obj\Debug\net11.0-windows\App.genruntimeconfig.cache
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\obj\Debug\net11.0-windows\ref\F.Injector.dll
+C:\Users\funni\Downloads\NXOTemp-v2.0\NXO Template\artifacts\F-Source\Loader\App\obj\Debug\net11.0-windows\App.csproj.Up2Date
